@@ -1,0 +1,26 @@
+store_id	store_name	city	state	region 
+1	New York Store 1	New York	NY	Northeast 
+2	New York Store 2	New York	NY	Northeast 
+3	Boston Store 1	Boston	MA	Northeast 
+4	Boston Store 2	Boston	MA	Northeast 
+5	Philadelphia Store 1	Philadelphia	PA	Northeast 
+6	Atlanta Store 1	Atlanta	GA	Southeast 
+7	Atlanta Store 2	Atlanta	GA	Southeast 
+8	Miami Store 1	Miami	FL	Southeast 
+9	Miami Store 2	Miami	FL	Southeast 
+10	Charlotte Store 1	Charlotte	NC	Southeast 
+11	Chicago Store 1	Chicago	IL	Midwest 
+12	Chicago Store 2	Chicago	IL	Midwest 
+13	Detroit Store 1	Detroit	MI	Midwest 
+14	Detroit Store 2	Detroit	MI	Midwest 
+15	Minneapolis Store 1	Minneapolis	MN	Midwest 
+16	Los Angeles Store 1	Los Angeles	CA	West 
+17	Los Angeles Store 2	Los Angeles	CA	West 
+18	Seattle Store 1	Seattle	WA	West 
+19	Seattle Store 2	Seattle	WA	West 
+20	Denver Store 1	Denver	CO	West
+21	Seattle Store 3	Seattle	WA	West 
+22	Chicago Store 3	Chicago	IL	Midwest 
+23	New York Store 3	New York	NY	Northeast 
+24	Boston Store 3	Boston	MA	Northeast 
+25	Denver Store 2	Denver	CO	West
